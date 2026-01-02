@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Site statique simple en HTML et CSS">
+  <title>Mon Site</title>
+  <link rel="preconnect" href="https://fonts.gstatic.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a class="logo" href="/">MonSite</a>
+      <nav class="nav">
+        <a href="index.html" class="active">Accueil</a>
+        <a href="about.html">À propos</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <button class="menu-toggle" aria-label="Ouvrir le menu">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <h1>Bâtissons quelque chose de simple et beau</h1>
+        <p>Un site statique rapide, accessible et prêt à évoluer.</p>
+        <a class="btn" href="#features">Découvrir</a>
+      </div>
+    </section>
+
+    <section id="features" class="features">
+      <div class="container grid-3">
+        <article class="card">
+          <h2>Rapide</h2>
+          <p>HTML + CSS = performances et simplicité.</p>
+        </article>
+        <article class="card">
+          <h2>Responsive</h2>
+          <p>Adapté à mobile, tablette, ordinateur.</p>
+        </article>
+        <article class="card">
+          <h2>Accessible</h2>
+          <p>Sémantique, contraste, balises ARIA basiques.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <small>© 2026 MonSite — Tous droits réservés</small>
+    </div>
+  </footer>
+
+  <script>
+    // Menu mobile simple
+    const toggle = document.querySelector('.menu-toggle');
+    const nav = document.querySelector('.nav');
+    toggle.addEventListener('click', () => nav.classList.toggle('open'));
+  </script>
+</body>
+</html>

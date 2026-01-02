@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>À propos — Mon Site</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a class="logo" href="/">MonSite</a>
+      <nav class="nav">
+        <a href="index.html">Accueil</a>
+        <a href="about.html" class="active">À propos</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <button class="menu-toggle" aria-label="Ouvrir le menu">☰</button>
+    </div>
+  </header>
+
+  <main class="container prose">
+    <h1>À propos</h1>
+    <p>Nous créons des expériences web simples, utiles et élégantes.</p>
+    <h2>Notre approche</h2>
+    <ul>
+      <li>Performance avant tout</li>
+      <li>Accessibilité par défaut</li>
+      <li>Design minimaliste</li>
+    </ul>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <small>© 2026 MonSite</small>
+    </div>
+  </footer>
+
+  <script>
+    const toggle = document.querySelector('.menu-toggle');
+    const nav = document.querySelector('.nav');
+    toggle.addEventListener('click', () => nav.classList.toggle('open'));
+  </script>
+</body>
+</html>
